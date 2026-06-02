@@ -151,7 +151,7 @@ export const projects: Project[] = [
       "Photography",
       "Portfolio",
     ],
-    demoUrl: "https://beccastudio.com/",
+    demoUrl: "https://beccastudio.netlify.app/",
     sourceUrl: "https://github.com/CamiloMaria/beccastudio",
     image: "/beccastudio.png",
   },
