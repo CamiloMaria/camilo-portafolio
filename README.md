@@ -22,10 +22,10 @@ Personal portfolio website with a retro arcade neon aesthetic. Built to showcase
 
 ```bash
 # Install dependencies
-npm install
+pnpm install
 
 # Run development server
-npm run dev
+pnpm dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) to view the portfolio.
@@ -41,7 +41,7 @@ Open [http://localhost:3000](http://localhost:3000) to view the portfolio.
 Deploy to Vercel:
 
 ```bash
-npm run build
+pnpm build
 vercel deploy
 ```
 
